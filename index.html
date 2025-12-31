@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Street Noodles House | Authentic Thai Street Food Dubai</title>
+    <meta name="description" content="Authentic Thai Street Food in Al Barsha, Dubai. Spicy Tom Yum, Pad Thai, and Street-style Noodles.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        street: {
+                            red: '#D32F2F',
+                            orange: '#FF5722',
+                            yellow: '#FFC107',
+                            dark: '#1a1a1a',
+                            light: '#f5f5f5'
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Oswald', 'sans-serif'],
+                        body: ['Rubik', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'pattern': "url('https://www.transparenttextures.com/patterns/cubes.png')",
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .hero-text-shadow {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+        .street-border {
+            border-bottom: 4px solid #FF5722;
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a1a1a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #FF5722;
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D32F2F;
+        }
+    </style>
+</head>
+<body class="bg-street-light text-street-dark font-body">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-street-dark/95 backdrop-blur-sm text-white border-b-4 border-street-orange shadow-lg transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wider flex items-center gap-2">
+                <span class="text-street-orange"><i class="fa-solid fa-bowl-food"></i></span>
+                Street Noodles <span class="text-street-yellow">House</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-8 font-heading text-lg tracking-wide">
+                <a href="#home" class="hover:text-street-orange transition-colors">Home</a>
+                <a href="#about" class="hover:text-street-orange transition-colors">About</a>
+                <a href="#menu" class="hover:text-street-orange transition-colors">Menu</a>
+                <a href="#location" class="hover:text-street-orange transition-colors">Location</a>
+                <a href="#location" class="bg-street-orange hover:bg-street-red text-white px-5 py-2 rounded-full transform hover:scale-105 transition-all shadow-md">
+                    Order Now
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-2xl text-white hover:text-street-orange transition-colors" onclick="toggleMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-street-dark border-t border-gray-700 absolute w-full">
+            <div class="flex flex-col p-4 space-y-4 font-heading text-xl text-center">
+                <a href="#home" class="hover:text-street-orange py-2" onclick="toggleMenu()">Home</a>
+                <a href="#about" class="hover:text-street-orange py-2" onclick="toggleMenu()">About</a>
+                <a href="#menu" class="hover:text-street-orange py-2" onclick="toggleMenu()">Menu</a>
+                <a href="#location" class="hover:text-street-orange py-2" onclick="toggleMenu()">Location</a>
+                <a href="#location" class="bg-street-orange text-white py-3 rounded-lg mx-4" onclick="toggleMenu()">Order Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="relative h-screen min-h-[600px] flex items-center justify-center bg-cover bg-center bg-fixed" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)), url('https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwYkjWQZe4bDvmWFlEIf5XiZPEEs-_YBSNlLQM3xbmGKMF1F0QvlGf18pyDTKe43DI8baeAJ2GdsK1OsDzhVLjdt7UE8DZ7eSNTa9HHmIduSDfeuDhR1q-YVK2awlKvNvkNSvb5=w408-h544-k-no');">
+        <div class="container mx-auto px-4 text-center text-white relative z-10">
+            <div class="mb-4 inline-block bg-street-orange px-4 py-1 rounded-sm transform -rotate-2 shadow-lg">
+                <span class="font-heading font-bold uppercase tracking-widest text-sm md:text-base">Authentic Thai Flavor</span>
+            </div>
+            <h1 class="font-heading text-5xl md:text-7xl lg:text-8xl font-bold mb-6 hero-text-shadow leading-tight">
+                THE REAL TASTE <br> OF <span class="text-street-yellow">BANGKOK</span>
+            </h1>
+            <p class="font-body text-xl md:text-2xl mb-10 max-w-2xl mx-auto text-gray-200">
+                Spicy broths, wok-fired noodles, and authentic street eats in the heart of Al Barsha.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#menu" class="bg-street-red hover:bg-red-700 text-white font-heading text-xl px-8 py-4 rounded shadow-lg transform hover:-translate-y-1 transition-all border-2 border-transparent">
+                    View Full Menu
+                </a>
+                <a href="tel:+97148827852" class="bg-transparent hover:bg-white hover:text-street-dark text-white border-2 border-white font-heading text-xl px-8 py-4 rounded shadow-lg transform hover:-translate-y-1 transition-all">
+                    <i class="fa-solid fa-phone mr-2"></i> Book a Table
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll Down Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <a href="#about" class="text-white text-3xl hover:text-street-orange transition-colors">
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Info Banner -->
+    <div class="bg-street-orange text-white py-6 shadow-inner">
+        <div class="container mx-auto px-4 flex flex-wrap justify-center gap-8 md:gap-16 text-center">
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-clock text-2xl md:text-3xl text-street-dark"></i>
+                <div class="text-left">
+                    <p class="font-heading font-bold uppercase text-sm">Opening Hours</p>
+                    <p class="font-bold">Daily: 10:00 AM - Late</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-location-dot text-2xl md:text-3xl text-street-dark"></i>
+                <div class="text-left">
+                    <p class="font-heading font-bold uppercase text-sm">Location</p>
+                    <p class="font-bold">Al Barsha 1, Dubai</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-motorcycle text-2xl md:text-3xl text-street-dark"></i>
+                <div class="text-left">
+                    <p class="font-heading font-bold uppercase text-sm">Delivery</p>
+                    <p class="font-bold">Available via Apps</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                
+                <!-- Image Section -->
+                <div class="w-full lg:w-1/2 relative">
+                    <!-- Orange Border Box Wrapper -->
+                    <div class="border-4 border-street-orange p-2 rounded-xl relative">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxVhwFI3O319eVL24SNwWMkVnPN64n3OsAxBasJGv-XH7nlN3iHlc92Mg1bFqz0XTzw3HxjSbPkYh0v1JU1lP7NsdIpLTjp3UaUKZP2J6LcYJgEvHeiEqn-e8Mrl-6_0xjjlwQPgWvYd6FR=s762-k-no" alt="Thai Street Food Cooking" class="rounded-lg shadow-xl w-full h-[350px] md:h-[400px] object-cover">
+                        
+                        <!-- Rating Badge -->
+                        <div class="absolute -bottom-5 -right-3 md:-bottom-6 md:-right-6 bg-street-dark text-white p-4 md:p-6 rounded-lg shadow-xl z-20">
+                            <p class="font-heading text-3xl md:text-4xl font-bold text-street-yellow">4.4<span class="text-lg md:text-xl text-white">/5</span></p>
+                            <p class="text-xs md:text-sm uppercase tracking-wide">Rated on Talabat</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="w-full lg:w-1/2">
+                    <h4 class="text-street-orange font-heading font-bold uppercase tracking-widest mb-2">Our Story</h4>
+                    <h2 class="font-heading text-4xl md:text-5xl font-bold mb-6 text-street-dark">Straight From The Streets of Thailand</h2>
+                    <p class="text-gray-600 mb-6 text-lg leading-relaxed">
+                        At Street Noodles House, we don't do "fancy fusion." We do authentic, fiery, and soulful Thai street food. Located in the bustling Al Barsha neighborhood, we serve up bowls of comfort that transport you directly to a night market in Bangkok.
+                    </p>
+                    <p class="text-gray-600 mb-8 text-lg leading-relaxed">
+                        From our signature Tom Yum soup that packs a punch to our wok-tossed Pad Thai, every dish is prepared with fresh herbs and traditional spices. Whether you're craving a late-night snack or a hearty lunch, our kitchen is always firing.
+                    </p>
+                    <ul class="grid grid-cols-2 gap-4 mb-8">
+                        <li class="flex items-center gap-2 text-street-dark font-medium"><i class="fa-solid fa-check text-street-green-600 text-street-orange"></i> Fresh Ingredients</li>
+                        <li class="flex items-center gap-2 text-street-dark font-medium"><i class="fa-solid fa-check text-street-green-600 text-street-orange"></i> Authentic Recipes</li>
+                        <li class="flex items-center gap-2 text-street-dark font-medium"><i class="fa-solid fa-check text-street-green-600 text-street-orange"></i> Halal Certified</li>
+                        <li class="flex items-center gap-2 text-street-dark font-medium"><i class="fa-solid fa-check text-street-green-600 text-street-orange"></i> Pocket Friendly</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20 bg-street-light bg-pattern">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-street-red font-heading font-bold uppercase tracking-widest">Delicious & Fresh</span>
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-street-dark mt-2">Street Favourites</h2>
+                <div class="w-24 h-1 bg-street-orange mx-auto mt-4 rounded"></div>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Item 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden group hover:shadow-2xl transition-all duration-300">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://plus.unsplash.com/premium_photo-1669150849084-a8bdc4ca3aa8?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Tom Yum Soup" class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500">
+                        <div class="absolute top-4 right-4 bg-street-red text-white font-bold px-3 py-1 rounded-full text-sm">Spicy</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-heading text-2xl font-bold text-street-dark">Spicy Tom Yum Soup</h3>
+                            <span class="text-street-orange font-bold text-xl">AED 49</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Authentic spicy and sour broth with lemongrass, galangal, kaffir lime leaves, and fresh prawns.</p>
+                        <button class="w-full border-2 border-street-dark text-street-dark font-bold py-2 rounded hover:bg-street-dark hover:text-white transition-colors">Order Now</button>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden group hover:shadow-2xl transition-all duration-300">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pad Thai" class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500">
+                        <div class="absolute top-4 right-4 bg-street-yellow text-street-dark font-bold px-3 py-1 rounded-full text-sm">Popular</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-heading text-2xl font-bold text-street-dark">Classic Pad Thai</h3>
+                            <span class="text-street-orange font-bold text-xl">AED 45</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Stir-fried rice noodles with egg, peanuts, bean sprouts, and your choice of chicken or shrimp in tamarind sauce.</p>
+                        <button class="w-full border-2 border-street-dark text-street-dark font-bold py-2 rounded hover:bg-street-dark hover:text-white transition-colors">Order Now</button>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden group hover:shadow-2xl transition-all duration-300">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Green Curry" class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-heading text-2xl font-bold text-street-dark">Thai Green Curry</h3>
+                            <span class="text-street-orange font-bold text-xl">AED 52</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Rich green curry paste with coconut milk, bamboo shoots, Thai basil, and chicken. Served with Jasmine rice.</p>
+                        <button class="w-full border-2 border-street-dark text-street-dark font-bold py-2 rounded hover:bg-street-dark hover:text-white transition-colors">Order Now</button>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden group hover:shadow-2xl transition-all duration-300">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Basil Chicken" class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-heading text-2xl font-bold text-street-dark">Basil Chicken Rice</h3>
+                            <span class="text-street-orange font-bold text-xl">AED 49</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Also known as Pad Kra Pao. Minced chicken stir-fried with holy basil and chilies, topped with a fried egg.</p>
+                        <button class="w-full border-2 border-street-dark text-street-dark font-bold py-2 rounded hover:bg-street-dark hover:text-white transition-colors">Order Now</button>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden group hover:shadow-2xl transition-all duration-300">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1596560548464-f010549b84d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sticky Rice" class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500">
+                        <div class="absolute top-4 right-4 bg-street-orange text-white font-bold px-3 py-1 rounded-full text-sm">Sweet</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-heading text-2xl font-bold text-street-dark">Mango Sticky Rice</h3>
+                            <span class="text-street-orange font-bold text-xl">AED 35</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Sweet glutinous rice with fresh coconut milk and ripe mango slices. The perfect dessert.</p>
+                        <button class="w-full border-2 border-street-dark text-street-dark font-bold py-2 rounded hover:bg-street-dark hover:text-white transition-colors">Order Now</button>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden group hover:shadow-2xl transition-all duration-300">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1556881286-fc6915169721?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Thai Milk Tea" class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-heading text-2xl font-bold text-street-dark">Thai Milk Tea</h3>
+                            <span class="text-street-orange font-bold text-xl">AED 18</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Classic orange Thai tea brewed with condensed milk. Sweet, creamy, and refreshing.</p>
+                        <button class="w-full border-2 border-street-dark text-street-dark font-bold py-2 rounded hover:bg-street-dark hover:text-white transition-colors">Order Now</button>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="inline-block bg-street-dark text-white font-heading text-xl px-10 py-4 rounded hover:bg-street-orange transition-colors shadow-lg">View Full Digital Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="location" class="py-20 bg-street-dark text-white relative">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row gap-8">
+                
+                <!-- Contact Info -->
+                <div class="w-full md:w-1/3 space-y-8">
+                    <div>
+                        <h4 class="text-street-orange font-heading font-bold uppercase tracking-widest mb-4">Visit Us</h4>
+                        <h2 class="font-heading text-4xl font-bold mb-6">Find Us In Al Barsha</h2>
+                        <p class="text-gray-400 mb-6 font-body leading-relaxed">
+                            We are located in the heart of Al Barsha 1, near the Mall of the Emirates. Look for the red and orange lights!
+                        </p>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="bg-street-orange p-3 rounded text-white">
+                            <i class="fa-solid fa-map-location-dot text-xl"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-heading font-bold text-xl mb-1">Address</h5>
+                            <p class="text-gray-400">Ground Floor, Al Badri 2 Building<br>Al Barsha 1, Dubai, UAE</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="bg-street-orange p-3 rounded text-white">
+                            <i class="fa-solid fa-phone text-xl"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-heading font-bold text-xl mb-1">Contact</h5>
+                            <p class="text-gray-400">
+                                <a href="tel:+97148827852" class="hover:text-white">+971 4 882 7852</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="bg-street-orange p-3 rounded text-white">
+                            <i class="fa-regular fa-clock text-xl"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-heading font-bold text-xl mb-1">Hours</h5>
+                            <p class="text-gray-400">Daily: 10:00 AM - Late</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map (Iframe placeholder for design) -->
+                <div class="w-full md:w-2/3 h-[400px] bg-gray-800 rounded-lg overflow-hidden border-4 border-gray-700">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3612.016335359288!2d55.2017345150085!3d25.11194308393566!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f6b4b5061adc3%3A0xe323816beaf206da!2sStreet%20Noodles%20House%20Restaurant!5e0!3m2!1sen!2sae!4v1683020000000!5m2!1sen!2sae" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-10 border-t border-gray-900">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <a href="#" class="font-heading text-2xl font-bold uppercase tracking-wider block mb-2">
+                    Street Noodles <span class="text-street-orange">House</span>
+                </a>
+                <p class="text-gray-500 text-sm">© 2025 Street Noodles House. All Rights Reserved.</p>
+            </div>
+
+            <div class="flex gap-6">
+                <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-street-orange transition-colors">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-600 transition-colors">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-green-500 transition-colors">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Change navbar style on scroll
+        window.addEventListener('scroll', function() {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-xl');
+                nav.classList.remove('py-3');
+                nav.classList.add('py-2');
+            } else {
+                nav.classList.remove('shadow-xl');
+                nav.classList.remove('py-2');
+                nav.classList.add('py-3');
+            }
+        });
+    </script>
+</body>
+</html>
